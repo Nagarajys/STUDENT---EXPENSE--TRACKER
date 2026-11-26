@@ -1,0 +1,11 @@
+{
+    "budget": 555,
+    "expenses": [
+        {
+            "amount": 54,
+            "category": "pencil",
+            "description": "1 box",
+            "date": "26 - 11 - 2026"
+        }
+    ]
+}
